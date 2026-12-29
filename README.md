@@ -1,63 +1,78 @@
-# Rakshitha P – Portfolio Website 🌐✨
+# Rakshitha P — Portfolio
 
-A personal portfolio website designed to showcase my projects, technical skills, achievements, and development journey in software development, AI, and full-stack web technologies.
+A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript.
 
----
+**Live portfolio:** https://my-portfolio-website-opal-five.vercel.app/  
+**GitHub:** https://github.com/Rakshitha-P286  
+**LinkedIn:** https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/
 
-## 📌 About the Portfolio
+## About
 
-This portfolio website represents my work, learning journey, and technical interests in areas such as:
-- Full Stack Development
-- Artificial Intelligence
-- Machine Learning
-- Problem Solving
-- Startup & Innovation Projects
+This site presents Rakshitha P's computer science education, selected software projects, technical interests, and current learning priorities. It intentionally distinguishes project prototypes and learning experience from production claims.
 
-The website is built to create a professional online presence and showcase my projects and skills in an organized and interactive way.
+## Built with
 
----
+- Semantic HTML
+- CSS (custom responsive layout, grid, and accessible motion preferences)
+- Vanilla JavaScript (mobile navigation and current-year footer)
+- Google Fonts (Manrope and DM Mono)
 
-## 🚀 Features
+No frontend framework or build step is required.
 
-- 👩‍💻 Personal Introduction Section
-- 📂 Project Showcase
-- 🛠️ Skills & Technologies Section
-- 📄 Resume / CV Section
-- 📞 Contact Information
-- 🌐 Responsive Design
-- ✨ Modern UI Design
-- 🔗 Social Media & GitHub Links
+## Run locally
 
----
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Rakshitha-P286/My-portfolio-website.git
+   cd My-portfolio-website
+   ```
+2. Open `index.html` in a browser, or serve the folder with a local static server:
+   ```bash
+   python -m http.server 8000
+   ```
+3. Visit http://localhost:8000.
 
-## 🛠️ Tech Stack
-
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- React.js *(if used)*
-
-### Design & Styling
-- CSS Flexbox
-- CSS Grid
-- Responsive Web Design
-
-### Development Tools
-- VS Code
-- Git & GitHub
-
----
-
-## ⚙️ Website Workflow
+## Project structure
 
 ```text
-Visitor Opens Portfolio
-        ↓
-Views Introduction & Skills
-        ↓
-Explores Projects & Achievements
-        ↓
-Accesses Resume & Contact Information
-        ↓
-Connects Through Social Links
+.
+├── index.html
+├── css/
+│   ├── portfolio.css
+│   └── existing vendor stylesheets and assets
+├── js/
+│   └── portfolio.js
+└── images/
+    └── portfolio imagery
+```
+
+The page uses a portrait image already present in `images/`. The existing vendor assets remain in the repository for backward compatibility; the redesigned page uses the custom `css/portfolio.css` stylesheet.
+
+## Sections
+
+- Introduction and profile
+- About and education
+- Selected projects with repository links
+- Technologies used and current learning focus
+- Learning journey
+- Contact and social links
+
+## Deployment
+
+The repository is connected to Vercel. Pushes to the configured production branch can affect the live site; feature branches should be reviewed through preview deployments before merging.
+
+## Accuracy and maintenance
+
+- Keep education dates and descriptions current.
+- Only list technologies that have actually been used.
+- Describe prototypes honestly and avoid presenting them as validated or production-ready systems.
+- Replace project links only after confirming the target repository and its public visibility.
+- Add a résumé link only when a current, publicly accessible résumé is available.
+
+## Accessibility and responsive behavior
+
+The page includes semantic landmarks, a skip link, descriptive image alternative text, an accessible mobile navigation toggle, and a reduced-motion media query. Check keyboard navigation and mobile layouts when making changes.
+
+## License
+
+Unless a separate license is added, the repository contents remain under the repository owner's copyright.
